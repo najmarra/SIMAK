@@ -2,6 +2,8 @@
 
 SIMAK adalah aplikasi web untuk mengelola kegiatan akademik universitas: data dosen, mahasiswa, mata kuliah, kelas, nilai, dan Kartu Hasil Studi (KHS). Aplikasi ini merupakan Final Project mata kuliah Web Framework, diadaptasi dari studi kasus **SISWAQU** dan dikembangkan untuk kebutuhan tingkat universitas.
 
+**Demo Online:** https://youtu.be/kjTJOX2iTic
+
 ---
 ## Tim Pengembang Kelompok S.PBKK
 
