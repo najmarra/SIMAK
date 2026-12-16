@@ -9,8 +9,8 @@ SIMAK adalah aplikasi web untuk mengelola kegiatan akademik universitas: data do
 
 | No | Nama Lengkap | NRP | Kelas | Kontribusi |
 | --- | --- | --- | --- | --- |
-| 1 | Rifat Qurratu Aini Irwandi | 5025241233 | PBKK D | [Database, UI, dan Modul Admin] |
-| 2 | Najma Lail Arazy | 5025241243 | PBKK D | [Authentication, Modul Dosen, dan Modul Mahasiswa] |
+| 1 | Rifat Qurratu Aini Irwandi | 5025241233 | PBKK D | Database, UI, dan Modul Admin |
+| 2 | Najma Lail Arazy | 5025241243 | PBKK D | Authentication, Modul Dosen, dan Modul Mahasiswa |
 
 ---
 
